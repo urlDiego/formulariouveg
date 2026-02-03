@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Formulario</title>
+</head>
+<body>
+
+    <form action="#" method="POST" class="formulario">
+        <h1 class="formulario__titulo">Registro de la persona Usuaria</h1>
+
+        <div class="formulario__campo">
+            <label for="nombre" class="formulario__etiqueta">Nombre:</label>
+            <input type="text" id="nombre" name="nombre" class="formulario__input" required>
+        </div>
+
+        <div class="formulario__campo">
+            <label for="apellido" class="formulario__etiqueta">Apellido:</label>
+            <input type="text" id="apellido" name="apellido" class="formulario__input" required>
+        </div>
+
+        <div class="formulario__campo">
+            <label for="email" class="formulario__etiqueta">Correo Electrónico:</label>
+            <input type="email" id="email" name="email" class="formulario__input" placeholder="ejemplo@correo.com" required>
+        </div>
+
+        <div class="formulario__campo">
+            <label for="password" class="formulario__etiqueta">Contraseña:</label>
+            <input type="password" id="password" name="password" class="formulario__input" required>
+        </div>
+
+        <div class="formulario__campo">
+            <label for="descripcion" class="formulario__etiqueta">Breve descripción sobre ti:</label>
+            <textarea id="descripcion" name="descripcion" class="formulario__textarea" rows="4"></textarea>
+        </div>
+
+        <div class="formulario__contenedor-intereses">
+            <p class="formulario__subtitulo"><strong>Intereses:</strong></p>
+            
+            <div class="formulario__opcion">
+                <input type="checkbox" id="tecnologia" name="intereses" value="tecnologia" class="formulario__checkbox">
+                <label for="tecnologia" class="formulario__etiqueta-checkbox">Tecnología</label>
+            </div>
+
+            <div class="formulario__opcion">
+                <input type="checkbox" id="arte" name="intereses" value="arte" class="formulario__checkbox">
+                <label for="arte" class="formulario__etiqueta-checkbox">Arte</label>
+            </div>
+
+            <div class="formulario__opcion">
+                <input type="checkbox" id="deporte" name="intereses" value="deporte" class="formulario__checkbox">
+                <label for="deporte" class="formulario__etiqueta-checkbox">Deporte</label>
+            </div>
+        </div>
+
+        <button type="submit" class="formulario__boton">Registrarse</button>
+    </form>
+    
+</body>
+</html>
